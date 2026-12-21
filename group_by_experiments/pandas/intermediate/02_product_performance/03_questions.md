@@ -1,3 +1,18 @@
+
+
+## Load the CSV datasets
+
+The datasets are in the `csv/` subfolder. Load them directly with pandas:
+
+```python
+import pandas as pd
+
+df_products = pd.read_csv("csv/products.csv")
+df_sales = pd.read_csv("csv/sales.csv")
+```
+
+Use these DataFrames to answer the questions below. No SQL setup or database is required.
+
 # Problem 02 — Product Performance
 
 Load products and sales into pandas.
