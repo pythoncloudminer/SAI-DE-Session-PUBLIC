@@ -1,3 +1,18 @@
+
+
+## Load the CSV datasets
+
+The datasets are in the `csv/` subfolder. Load them directly with pandas:
+
+```python
+import pandas as pd
+
+df_stores = pd.read_csv("csv/stores.csv")
+df_daily_sales = pd.read_csv("csv/daily_sales.csv")
+```
+
+Use these DataFrames to answer the questions below. No SQL setup or database is required.
+
 # Problem 05 — Monthly Business Report
 
 Load stores and daily_sales into pandas.
