@@ -1,3 +1,18 @@
+
+
+## Load the CSV datasets
+
+The datasets are in the `csv/` subfolder. Load them directly with pandas:
+
+```python
+import pandas as pd
+
+df_customers = pd.read_csv("csv/customers.csv")
+df_orders = pd.read_csv("csv/orders.csv")
+```
+
+Use these DataFrames to answer the questions below. No SQL setup or database is required.
+
 # Problem 01 — Customer Revenue Analysis
 
 Load both tables into pandas DataFrames.
