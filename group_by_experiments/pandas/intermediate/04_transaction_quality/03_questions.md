@@ -1,3 +1,17 @@
+
+
+## Load the CSV datasets
+
+The datasets are in the `csv/` subfolder. Load them directly with pandas:
+
+```python
+import pandas as pd
+
+df_transactions = pd.read_csv("csv/transactions.csv")
+```
+
+Use these DataFrames to answer the questions below. No SQL setup or database is required.
+
 # Problem 04 — Transaction Quality and Cleaning
 
 Load transactions into pandas.
