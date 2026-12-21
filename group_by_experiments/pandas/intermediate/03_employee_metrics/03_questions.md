@@ -1,3 +1,18 @@
+
+
+## Load the CSV datasets
+
+The datasets are in the `csv/` subfolder. Load them directly with pandas:
+
+```python
+import pandas as pd
+
+df_employees = pd.read_csv("csv/employees.csv")
+df_performance = pd.read_csv("csv/performance.csv")
+```
+
+Use these DataFrames to answer the questions below. No SQL setup or database is required.
+
 # Problem 03 — Employee Performance Metrics
 
 Load employees and performance into pandas.
